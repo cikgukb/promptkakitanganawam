@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Prompt Kakitangan Awam</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-title">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--google-blue);"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/><path d="M7 7h.01"/></svg>
+      <span>Katalog</span>
+      <span>Prompt</span>
+      <span>Kakitangan</span>
+      <span>Awam</span>
+    </div>
+    
+    <div class="lang-toggle">
+      <button id="btn-ms" class="lang-btn active">Melayu</button>
+      <button id="btn-en" class="lang-btn">English</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-container">
+    
+    <section class="intro">
+      <h1 id="app-title">Katalog Prompt Kakitangan Awam</h1>
+      <p id="app-subtitle">Salin dan tampal prompt ini ke dalam Gemini atau Claude untuk memudahkan tugasan harian anda.</p>
+    </section>
+
+    <!-- Tabs Navigation -->
+    <div class="tabs-container">
+      <button id="tab-catalog" class="tab-btn active">Katalog Prompt</button>
+      <button id="tab-tutorial" class="tab-btn">Tutorial & Tips</button>
+    </div>
+
+    <!-- View: Catalog -->
+    <div id="view-catalog" class="view-section active">
+      <!-- Categories -->
+      <section class="categories" id="categories">
+        <!-- Chips will be generated here -->
+      </section>
+
+      <!-- Prompts Grid -->
+      <section class="prompt-grid" id="prompt-grid">
+        <!-- Cards will be generated here -->
+      </section>
+    </div>
+
+    <!-- View: Tutorial -->
+    <div id="view-tutorial" class="view-section hidden">
+      <div class="tutorial-layout">
+        
+        <!-- Tutorial Content (Text) -->
+        <div class="tutorial-content" id="tutorial-content">
+          <!-- Rendered via JS -->
+        </div>
+
+        <!-- Tutorial Graphic & Checklist -->
+        <div class="tutorial-sidebar">
+          <img src="assets/tutorial.png" alt="AI Checklist Illustration" class="tutorial-img">
+          
+          <div class="checklist-card">
+            <h3 id="checklist-title">Checklist Prompt Berkesan</h3>
+            <ul class="checklist-items" id="checklist-items">
+              <!-- Rendered via JS -->
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <img src="assets/profile.png" alt="Profile Picture" class="profile-pic">
+      <span class="footer-text" id="footer-text">Aplikasi ini dijana oleh <a href="https://cikgukb.my" target="_blank">cikgukb</a></span>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">Prompt berjaya disalin!</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
